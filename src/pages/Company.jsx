@@ -228,7 +228,7 @@ export function Company({ message, messageShown, setMessageShown }) {
                                 <div className="text-[#636464] bg-[#fafafa] rounded-lg p-3.75 m-3.75 w-full max-h-fit">{translation?.data?.business?.no_records_for_properties}</div>
                             )}
                         </div>
-                        <div className="flex items-center justify-between w-full max-[992px]:flex-col max-[992px]:items-center mt-5">
+                        <div className="flex items-center justify-between w-full max-[992px]:flex-col max-[992px]:items-start mt-5">
                             {companyProperties?.data?.properties?.length > 0 && <p className="text-[#6C757D] max-[992px]:mb-4 max-[992px]:mt-4">
                                 {companyProperties?.pagination?.pagination_text}
                             </p>}
