@@ -26,7 +26,7 @@ export function SettingsCard({ title, description, setPersonalSelectPopUp, prefe
             : <div className="flex items-center justify-center gap-7.5">
                 <div className="flex">
                     {team?.personals
-                        ?.filter(item => preference.data.price_offer_users.includes(item.id))
+                        ?.filter(item => preference?.data?.price_offer_users?.includes(item.id))
                         .map(item => (
                             <div
                                 key={item.id}
