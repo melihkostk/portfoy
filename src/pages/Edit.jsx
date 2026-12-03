@@ -135,7 +135,7 @@ export function Edit() {
                             </div>
                             <div className="flex flex-col w-[48%] max-[992px]:w-full m-2.5 max-[992px]:m-0">
                                 <label className="text-[#212529] font-medium" htmlFor="taxNumber">{translation?.data?.business?.tax_number}</label>
-                                <input id="taxNumber" name="taxNumber" value={taxNumber} onChange={(e) => setTaxNumber(e.target.value)} className="px-3 font-medium py-1.5 border bg-white border-[#D9D9D9] rounded-lg focus:outline-none" type="number" placeholder={translation?.data?.business?.tax_number} />
+                                <input id="taxNumber" name="taxNumber" value={taxNumber} onChange={(e) => setTaxNumber(e.target.value)} className="appearance-none px-3 font-medium py-1.5 border bg-white border-[#D9D9D9] rounded-lg focus:outline-none" type="number" placeholder={translation?.data?.business?.tax_number} />
                             </div>
                             <div className="flex flex-col w-[48%] max-[992px]:w-full m-2.5 max-[992px]:m-0">
                                 <label className="text-[#212529] font-medium" htmlFor="licenceFile">{translation?.data?.business?.licence_file}</label>
@@ -147,7 +147,7 @@ export function Edit() {
                             </div>
                             <div className="flex flex-col w-[48%] max-[992px]:w-full m-2.5 max-[992px]:m-0">
                                 <label className="text-[#212529] font-medium" htmlFor="centralNumber">{translation?.data?.business?.licence_number}</label>
-                                <input id="centralNumber" name="centralNumber" value={centralNumber} onChange={(e) => setCentralNumber(e.target.value)} className="px-3 font-medium py-1.5 border bg-white border-[#D9D9D9] rounded-lg focus:outline-none" type="number" placeholder={translation?.data?.business?.licence_number} />
+                                <input id="centralNumber" name="centralNumber" value={centralNumber} onChange={(e) => setCentralNumber(e.target.value)} className="appearance-none px-3 font-medium py-1.5 border bg-white border-[#D9D9D9] rounded-lg focus:outline-none" type="number" placeholder={translation?.data?.business?.licence_number} />
                             </div>
                         </div>
                     </div>

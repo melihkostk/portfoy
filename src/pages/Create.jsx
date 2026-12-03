@@ -273,11 +273,11 @@ export function Create() {
                             {pricingType === "PASS" && <div>
                                 <div className="mb-5">
                                     <label className="text-sm font-medium text-[#212529] opacity-50 mb-2" htmlFor="pass">{translation?.data?.business?.pass_price}</label>
-                                    <input id="pass" name="pass" required value={passPrice} onChange={(e) => setPassPrice(e.target.value)} className="block focus:outline-none font-medium rounded-lg p-2.5 border border-[#e8e8e8] w-full" type="number" placeholder={translation?.data?.business?.pass_price} />
+                                    <input id="pass" name="pass" required value={passPrice} onChange={(e) => setPassPrice(e.target.value)} className="appearance-none block focus:outline-none font-medium rounded-lg p-2.5 border border-[#e8e8e8] w-full" type="number" placeholder={translation?.data?.business?.pass_price} />
                                 </div>
                                 <div className="mb-5">
                                     <label className="text-sm font-medium text-[#212529] opacity-50 mb-2" htmlFor="sell">{translation?.data?.business?.sell_price}</label>
-                                    <input id="sell" name="sell" required value={sellPrice} onChange={(e) => setSellPrice(e.target.value)} className="block focus:outline-none font-medium rounded-lg p-2.5 border border-[#e8e8e8] w-full" type="number" placeholder={translation?.data?.business?.sell_price} />
+                                    <input id="sell" name="sell" required value={sellPrice} onChange={(e) => setSellPrice(e.target.value)} className="appearance-none block focus:outline-none font-medium rounded-lg p-2.5 border border-[#e8e8e8] w-full" type="number" placeholder={translation?.data?.business?.sell_price} />
                                 </div>
                             </div>}
                             {pricingType === "COMISSION" && <div>
@@ -289,11 +289,11 @@ export function Create() {
                                     <div className="flex gap-3.75">
                                         <div className="mb-5 flex-1">
                                             <label className="text-sm text-[#212529] opacity-50 mb-2" htmlFor="buyer">{translation?.data?.business?.buyer_commission_rate}</label>
-                                            <input id="buyer" name="buyer" required value={buyerCommutionRate} onChange={(e) => setBuyerCommutionRate(e.target.value)} className="block focus:outline-none rounded-lg p-2.5 border border-[#e8e8e8] w-full" type="number" placeholder={translation?.data?.business?.buyer_commission_rate} />
+                                            <input id="buyer" name="buyer" required value={buyerCommutionRate} onChange={(e) => setBuyerCommutionRate(e.target.value)} className="appearance-none block focus:outline-none rounded-lg p-2.5 border border-[#e8e8e8] w-full" type="number" placeholder={translation?.data?.business?.buyer_commission_rate} />
                                         </div>
                                         <div className="mb-5 flex-1">
                                             <label className="text-sm text-[#212529] opacity-50 mb-2" htmlFor="seller">{translation?.data?.business?.seller_commission_rate}</label>
-                                            <input id="seller" name="seller" required value={sellerCommutionRate} onChange={(e) => setSellerCommutionRate(e.target.value)} className="block focus:outline-none rounded-lg p-2.5 border border-[#e8e8e8] w-full" type="number" placeholder={translation?.data?.business?.seller_commission_rate} />
+                                            <input id="seller" name="seller" required value={sellerCommutionRate} onChange={(e) => setSellerCommutionRate(e.target.value)} className="appearance-none block focus:outline-none rounded-lg p-2.5 border border-[#e8e8e8] w-full" type="number" placeholder={translation?.data?.business?.seller_commission_rate} />
                                         </div>
                                     </div>
                                 </div>
@@ -308,7 +308,7 @@ export function Create() {
                             </div>
                             <div className="flex mb-5">
                                 <div className="bg-[#e2e2e2] text-[#737373] text-xs font-bold w-12.5 rounded-l-lg flex items-center justify-center">{currencies.find(item => item.id == selectedCurrencie).code}</div>
-                                <input className="w-full py-1.5 px-3 rounded-r-lg border font-medium border-[#d9d9d9]" type="number" placeholder={translation?.data?.business?.property_type_prices} />
+                                <input className="appearance-none w-full py-1.5 px-3 rounded-r-lg border font-medium border-[#d9d9d9]" type="number" placeholder={translation?.data?.business?.property_type_prices} />
                             </div>
                             <div className="mt-2 flex justify-center">
                                 <button className="bg-[#f1f1f1] py-2 px-5 rounded-lg text-[#4b4b4b] font-bold text-sm cursor-pointer hover:bg-[#c3c3c3] transition-colors duration-300 ease-in-out">{translation?.data?.business?.add_new_price}</button>

@@ -95,19 +95,19 @@ export function EditPropertyInfo({
                         <div className="flex max-[992px]:flex-col">
                             {!detail.hasPriceRange && <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.pass_price.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="pass">{translation?.data?.business?.pass_price} <span className="text-sm">({currencies.find(item => item.id === currency)?.title})</span></label>
-                                <input id="pass" name="pass" value={passPrice} onChange={(e) => setPassPrice(e.target.value)} className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9] focus:outline-none" type="number" />
+                                <input id="pass" name="pass" value={passPrice} onChange={(e) => setPassPrice(e.target.value)} className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9] focus:outline-none" type="number" />
                             </div>}
                             {!detail.hasPriceRange && <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.sell_price.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="sell">{translation?.data?.business?.sell_price} <span className="text-sm">({currencies.find(item => item.id === currency)?.title})</span></label>
-                                <input id="sell" value={sellPrice} onChange={(e) => setSellPrice(e.target.value)} name="sell" className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9] focus:outline-none" type="number" />
+                                <input id="sell" value={sellPrice} onChange={(e) => setSellPrice(e.target.value)} name="sell" className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9] focus:outline-none" type="number" />
                             </div>}
                             {detail.hasPriceRange && <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.min_price.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="min">{translation?.data?.business?.min_price} <span className="text-sm">({currencies.find(item => item.id === currency)?.title})</span></label>
-                                <input id="min" name="min" value={minPrice} onChange={(e) => setMinPrice(e.target.value)} className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9] focus:outline-none" type="number" />
+                                <input id="min" name="min" value={minPrice} onChange={(e) => setMinPrice(e.target.value)} className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9] focus:outline-none" type="number" />
                             </div>}
                             {detail.hasPriceRange && <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.max_price.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="max">{translation?.data?.business?.max_price} <span className="text-sm">({currencies.find(item => item.id === currency)?.title})</span></label>
-                                <input id="max" name="max" value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9] focus:outline-none" type="number" />
+                                <input id="max" name="max" value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9] focus:outline-none" type="number" />
                             </div>}
                             {detail.hasPriceRange && <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.property_type_prices.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="price-option">{translation?.data?.business?.property_type_prices} ( {prices?.data?.prices?.length} {translation?.data?.business?.property_type_prices_count.replace(":count", "")} )</label>

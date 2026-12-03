@@ -635,15 +635,15 @@ export function Filter({searchParams , typeId}) {
                         <div className="flex-1 max-w-full pr-2.5 border-r border-r-[#eeeeee] max-[992px]:border-r-0">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">MetreKare</label>
                             <div type="button" className="flex justify-between cursor-pointer w-full">
-                                <input name="min_area" value={minArea} onChange={(e) => setMinArea(e.target.value)} className="text-sm flex-1 focus:outline-none" type="number" placeholder="min" />
-                                <input name="max_area" value={maxArea} onChange={(e) => setMaxArea(e.target.value)} className="text-sm flex-1 focus:outline-none" type="number" placeholder="max" />
+                                <input name="min_area" value={minArea} onChange={(e) => setMinArea(e.target.value)} className="appearance-none text-sm flex-1 focus:outline-none" type="number" placeholder="min" />
+                                <input name="max_area" value={maxArea} onChange={(e) => setMaxArea(e.target.value)} className="appearance-none text-sm flex-1 focus:outline-none" type="number" placeholder="max" />
                             </div>
                         </div>
                         <div className="flex-1 max-w-full pr-2.5 border-r border-r-[#eeeeee] max-[992px]:border-r-0">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">bina yaşı</label>
                             <div type="button" className="flex justify-between cursor-pointer flex-1">
-                                <input name="min_building_age" min={0} value={minBuildingAge} onChange={(e) => setMinBuildingAge(e.target.value)} className="text-sm flex-1 focus:outline-none" type="number" placeholder="min" />
-                                <input name="max_building_age" value={maxBuildingAge} onChange={(e) => setMaxBuildingAge(e.target.value)} className="text-sm flex-1 focus:outline-none" type="number" placeholder="max" />
+                                <input name="min_building_age" min={0} value={minBuildingAge} onChange={(e) => setMinBuildingAge(e.target.value)} className="appearance-none text-sm flex-1 focus:outline-none" type="number" placeholder="min" />
+                                <input name="max_building_age" value={maxBuildingAge} onChange={(e) => setMaxBuildingAge(e.target.value)} className="appearance-none text-sm flex-1 focus:outline-none" type="number" placeholder="max" />
                             </div>
                         </div>
                         <div>
@@ -866,8 +866,8 @@ export function Filter({searchParams , typeId}) {
                         <div className="flex-1 max-w-full pr-2.5 border-r border-r-[#eeeeee] max-[992px]:border-r-0">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">MetreKare</label>
                             <button type="button" className="flex justify-between cursor-pointer w-full">
-                                <input name="min_area" value={minArea} onChange={(e) => setMinArea(e.target.value)} className="text-sm flex-1 focus:outline-none" type="number" placeholder="min" />
-                                <input name="max_area" value={maxArea} onChange={(e) => setMaxArea(e.target.value)} className="text-sm flex-1 focus:outline-none" type="number" placeholder="max" />
+                                <input name="min_area" value={minArea} onChange={(e) => setMinArea(e.target.value)} className="appearance-none text-sm flex-1 focus:outline-none" type="number" placeholder="min" />
+                                <input name="max_area" value={maxArea} onChange={(e) => setMaxArea(e.target.value)} className="appearance-none text-sm flex-1 focus:outline-none" type="number" placeholder="max" />
                             </button>
                         </div>
                         <div>
@@ -976,8 +976,8 @@ export function Filter({searchParams , typeId}) {
                         <div className="flex-1 max-w-full pr-2.5 border-r border-r-[#eeeeee] max-[992px]:border-r-0">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">MetreKare</label>
                             <button type="button" className="flex justify-between cursor-pointer w-full">
-                                <input name="min_area" value={minArea} onChange={(e) => setMinArea(e.target.value)} className="text-sm flex-1 focus:outline-none" type="number" placeholder="min" />
-                                <input name="max_area" value={maxArea} onChange={(e) => setMaxArea(e.target.value)} className="text-sm flex-1 focus:outline-none" type="number" placeholder="max" />
+                                <input name="min_area" value={minArea} onChange={(e) => setMinArea(e.target.value)} className="appearance-none text-sm flex-1 focus:outline-none" type="number" placeholder="min" />
+                                <input name="max_area" value={maxArea} onChange={(e) => setMaxArea(e.target.value)} className="appearance-none text-sm flex-1 focus:outline-none" type="number" placeholder="max" />
                             </button>
                         </div>
                         <div className="flex-1 max-w-full pr-2.5">

@@ -186,7 +186,7 @@ export function PropertiesDetail() {
                             <form onSubmit={handlePriceOffer}>
                                 <div>
                                     <label className="text-[#212529] text-base font-medium" htmlFor="price">{translation?.data?.business?.your_offer_price.replace("(:currency)", `(${details?.prices?.primary?.code})`)}</label>
-                                    <input value={price} onChange={(e) => setPrice(e.target.value)} required className="w-full border border-[#d9d9d9] rounded-lg py-1.5 px-3 focus:outline-none" type="number" placeholder="" name="price" id="price" min={1} />
+                                    <input value={price} onChange={(e) => setPrice(e.target.value)} required className="appearance-none w-full border border-[#d9d9d9] rounded-lg py-1.5 px-3 focus:outline-none" type="number" placeholder="" name="price" id="price" min={1} />
                                 </div>
                                 <div>
                                     <label className="text-[#212529] text-base font-medium" htmlFor="note">{translation?.data?.business?.notes}</label>

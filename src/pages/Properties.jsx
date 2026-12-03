@@ -440,7 +440,7 @@ export function Properties() {
                                                                         type="number"
                                                                         min={param.details?.min ?? undefined}
                                                                         placeholder={translation?.data?.business?.min}
-                                                                        className="border border-[#ced4da] rounded-lg py-1.5 px-3 w-full  min-h-9.5 focus:outline-none"
+                                                                        className="appearance-none border border-[#ced4da] rounded-lg py-1.5 px-3 w-full  min-h-9.5 focus:outline-none"
                                                                         value={paramValues[param.id]?.min ?? ""}
                                                                         onChange={(e) => handleRangeParam(param.id, "min", e.target.value)}
                                                                     />
@@ -449,7 +449,7 @@ export function Properties() {
                                                                             type="number"
                                                                             max={param.details?.max ?? undefined}
                                                                             placeholder={translation?.data?.business?.max}
-                                                                            className="border border-[#ced4da] rounded-lg py-1.5 px-3 w-full focus:outline-none"
+                                                                            className="appearance-none border border-[#ced4da] rounded-lg py-1.5 px-3 w-full focus:outline-none"
                                                                             value={paramValues[param.id]?.max ?? ""}
                                                                             onChange={(e) => handleRangeParam(param.id, "max", e.target.value)}
                                                                         />

@@ -543,7 +543,7 @@ export function EditProperty({ setMessage, setMessageShown }) {
                                     {item.price?.code}
                                 </div>
                                 <div className="flex-1 px-3 py-1.5">
-                                    <input className="w-full focus:outline-none" value={item.price?.number} type="number" name="" id="" />
+                                    <input className="appearance-none w-full focus:outline-none" value={item.price?.number} type="number" name="" id="" />
                                 </div>
                                 <div className="bg-[#e2e2e2] text-[#626262] hover:text-white text-sm font-semibold flex items-center justify-center rounded-r-lg w-9.5 hover:bg-[#ff2020] transition-colors duration-300 ease-in-out">
                                     <button onClick={() => handleDeletePrice(item.id)}
