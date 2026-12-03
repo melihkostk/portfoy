@@ -170,7 +170,7 @@ export function Create() {
                             )}
                         </div>
                         {selectedType === 29 && <div className="mt-5">
-                            <select value={selectedProject} onChange={(e) => setSelectedProject(e.target.value)} className="w-full bg-[#f8f8f8] p-2.5 rounded-lg focus-visible:outline-none text-[#818181] font-medium" name="" id="">
+                            <select value={selectedProject} onChange={(e) => setSelectedProject(e.target.value)} className="appearance-none w-full bg-[#f8f8f8] p-2.5 rounded-lg focus-visible:outline-none text-[#818181] font-medium" name="" id="">
                                 <option value="">{translation?.data?.business?.choose?.any}</option>
                                 {propertyType?.find(item => item.id === 29)?.childrens?.map(item => (
                                     <option key={item.id} value={item.id}>{item.title}</option>
@@ -184,7 +184,7 @@ export function Create() {
                             <div className="flex justify-start flex-wrap items-start max-[992px]:flex-col">
                                 <div className="flex flex-col max-[992px]:m-0 m-2.5 flex-1 max-w-full max-[992px]:w-full">
                                     <label className="text-sm font-medium text-[#212529] opacity-50" htmlFor="country">{translation?.data?.business?.choose?.country}</label>
-                                    <select id="country" name="country" required value={selectedCountry} onChange={(e) => setSelectedCountry(e.target.value)} className="p-2.5 border font-medium border-[#e8e8e8] rounded-lg w-full">
+                                    <select id="country" name="country" required value={selectedCountry} onChange={(e) => setSelectedCountry(e.target.value)} className="appearance-none p-2.5 border font-medium border-[#e8e8e8] rounded-lg w-full">
                                         <option value="">{translation?.data?.business?.choose?.country}</option>
                                         {countries?.data?.map(item => (
                                             <option key={item.id} value={item.id}>{item.title}</option>
@@ -193,7 +193,7 @@ export function Create() {
                                 </div>
                                 <div className="flex flex-col max-[992px]:m-0 m-2.5 flex-1 max-w-full max-[992px]:w-full">
                                     <label className="text-sm font-medium text-[#212529] opacity-50" htmlFor="city">{translation?.data?.business?.choose?.city}</label>
-                                    <select id="city" name="city" required value={selectedCity} onChange={(e) => setSelectedCity(e.target.value)} className="p-2.5 border font-medium border-[#e8e8e8] rounded-lg w-full">
+                                    <select id="city" name="city" required value={selectedCity} onChange={(e) => setSelectedCity(e.target.value)} className="appearance-none p-2.5 border font-medium border-[#e8e8e8] rounded-lg w-full">
                                         <option value="">{translation?.data?.business?.choose?.city}</option>
                                         {cities.map(item => (
                                             <option key={item.id} value={item.id}>{item.title}</option>
@@ -202,7 +202,7 @@ export function Create() {
                                 </div>
                                 <div className="flex flex-col max-[992px]:m-0 m-2.5 flex-1 max-w-full max-[992px]:w-full">
                                     <label className="text-sm font-medium text-[#212529] opacity-50" htmlFor="district">{translation?.data?.business?.choose?.district}</label>
-                                    <select id="district" name="district" required value={selectedDistrict} onChange={(e) => setSelectedDistrict(e.target.value)} className="p-2.5 font-medium border border-[#e8e8e8] rounded-lg w-full">
+                                    <select id="district" name="district" required value={selectedDistrict} onChange={(e) => setSelectedDistrict(e.target.value)} className="appearance-none p-2.5 font-medium border border-[#e8e8e8] rounded-lg w-full">
                                         <option value="">{translation?.data?.business?.choose?.district}</option>
                                         {district.map(item => (
                                             <option key={item.id} value={item.id}>{item.title}</option>
@@ -211,7 +211,7 @@ export function Create() {
                                 </div>
                                 <div className="flex flex-col max-[992px]:m-0 m-2.5 flex-1 max-w-full max-[992px]:w-full">
                                     <label className="text-sm font-medium text-[#212529] opacity-50" htmlFor="street">{translation?.data?.business?.choose?.street}</label>
-                                    <select id="street" name="street" required value={selectedStreet} onChange={(e) => setSelectedStreet(e.target.value)} className="p-2.5 font-medium border border-[#e8e8e8] rounded-lg w-full">
+                                    <select id="street" name="street" required value={selectedStreet} onChange={(e) => setSelectedStreet(e.target.value)} className="appearance-none p-2.5 font-medium border border-[#e8e8e8] rounded-lg w-full">
                                         <option value="">{translation?.data?.business?.choose?.street}</option>
                                         {streets.map(item => (
                                             <option key={item.id} value={item.id}>{item.title}</option>
@@ -239,7 +239,7 @@ export function Create() {
                             </div>
                             <div className="flex flex-col w-1/2">
                                 <label className="text-sm text-[#212529] opacity-50 font-medium" htmlFor="">Oda Sayısı</label>
-                                <select className="py-1.5 px-3 rounded-lg flex-1 border border-[#d9d9d9]" name="" id="">
+                                <select className="appearance-none py-1.5 px-3 rounded-lg flex-1 border border-[#d9d9d9]" name="" id="">
                                     <option value="">Oda Sayısı</option>
                                     {propertyType?.find(item => item.id === 29)?.childrens?.find(child => child.id === Number(selectedProject))?.presetFeatures?.find(item => item.id === 1)?.options?.map(item => (
                                         <option key={item.id} value={item.id}>{item.title}</option>

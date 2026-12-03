@@ -52,7 +52,7 @@ export function CreateOfferModel({ setOfferModalShown, notify ,  setNotify ,hand
                         <form onSubmit={() => setStep(2)}>
                             <div className="flex flex-col mb-2">
                                 <label htmlFor="" className="mb-2 text-[#212529] font-medium">{translation?.data?.business?.choose?.customer}</label>
-                                <select value={selectedCustomer} onChange={(e) => setSelectedCustomer(e.target.value)} required name="" id="" className="border border-[#d9d9d9] text-[#212529] font-medium rounded-lg py-1.5 px-3">
+                                <select value={selectedCustomer} onChange={(e) => setSelectedCustomer(e.target.value)} required name="" id="" className="appearance-none border border-[#d9d9d9] text-[#212529] font-medium rounded-lg py-1.5 px-3">
                                     <option disabled value="">{translation?.data?.business?.choose?.customer}</option>
                                     {customers?.data?.customers?.map(item => (
                                         <option value={item.id} key={item.id}>{item.name}</option>
@@ -61,7 +61,7 @@ export function CreateOfferModel({ setOfferModalShown, notify ,  setNotify ,hand
                             </div>
                             <div className="flex flex-col">
                                 <label htmlFor="" className="mb-2 text-[#212529] font-medium">{translation?.data?.business?.choose?.currency}</label>
-                                <select value={selectedCurrencie} onChange={(e) => setSelectedCurrencie(e.target.value)} required name="" id="" className="border border-[#d9d9d9] text-[#212529] font-medium rounded-lg py-1.5 px-3">
+                                <select value={selectedCurrencie} onChange={(e) => setSelectedCurrencie(e.target.value)} required name="" id="" className="appearance-none border border-[#d9d9d9] text-[#212529] font-medium rounded-lg py-1.5 px-3">
                                     <option disabled value="">{translation?.data?.business?.choose?.currency}</option>
                                     {currencies?.map(item => (
                                         <option value={item.code} key={item.id}>{item.code}</option>

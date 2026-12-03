@@ -128,7 +128,7 @@ export function EditPropertyInfo({
                             </div>}
                             <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.currency.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="currency">{translation?.data?.business?.currency}</label>
-                                <select value={currency} onChange={(e) => setCurrency(e.target.value)} id="currency" name="currency" className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]" >
+                                <select value={currency} onChange={(e) => setCurrency(e.target.value)} id="currency" name="currency" className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]" >
                                     {currencies?.map(item => (
                                         <option value={item.id} key={item.id}>
                                             {item.title}
@@ -140,7 +140,7 @@ export function EditPropertyInfo({
                         <div className="flex max-[992px]:flex-col">
                             <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.choose?.country.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="country">{translation?.data?.business?.choose?.country}</label>
-                                <select className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]" id="country" name="country" value={country} onChange={(e) => setCountry(e.target.value)}>
+                                <select className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]" id="country" name="country" value={country} onChange={(e) => setCountry(e.target.value)}>
                                     {countries?.data?.map(item => (
                                         <option value={item.id} key={item.id}>{item.title}</option>
                                     ))}
@@ -148,7 +148,7 @@ export function EditPropertyInfo({
                             </div>
                             <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.choose?.city.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="city">{translation?.data?.business?.choose?.city}</label>
-                                <select className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]" id="country" name="country" value={city} onChange={(e) => setCity(e.target.value)}>
+                                <select className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]" id="country" name="country" value={city} onChange={(e) => setCity(e.target.value)}>
                                     {cities.map(item => (
                                         <option value={item.id} key={item.id}>{item.title}</option>
                                     ))}
@@ -156,7 +156,7 @@ export function EditPropertyInfo({
                             </div>
                             <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.choose?.district.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="district">{translation?.data?.business?.choose?.district}</label>
-                                <select id="district" name="district" value={district} onChange={(e) => setDistrict(e.target.value)} className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]">
+                                <select id="district" name="district" value={district} onChange={(e) => setDistrict(e.target.value)} className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]">
                                     {districts?.map(item => (
                                         <option value={item.id} key={item.id}>{item.title}</option>
                                     ))}
@@ -164,7 +164,7 @@ export function EditPropertyInfo({
                             </div>
                             <div className="flex-1 px-3 mb-2">
                                 <label className={`${errorMessage.toLowerCase().includes(translation?.data?.business?.choose?.street.toLowerCase()) ? "text-red-500 font-semibold" : "text-[#6c757d]"}`} htmlFor="street">{translation?.data?.business?.choose?.street}</label>
-                                <select id="street" name="street" value={street} onChange={(e) => setStreet(e.target.value)} className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]" type="text">
+                                <select id="street" name="street" value={street} onChange={(e) => setStreet(e.target.value)} className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]" type="text">
                                     {streets.map(item => (
                                         <option value={item.id} key={item.id}>{item.title}</option>
                                     ))}
@@ -221,7 +221,7 @@ export function EditPropertyInfo({
                                                         ? feature.options.filter(option => feature.value.includes(option.id)).map(option => option.title).join(", ")
                                                         : feature.title}
                                                 </button>
-                                                : <select id={feature.id} name={feature.id} key={feature.id} value={feature.value} onChange={(e) => handleFeatureChange(groupIndex, feature.id, e.target.value)} className="py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]">
+                                                : <select id={feature.id} name={feature.id} key={feature.id} value={feature.value} onChange={(e) => handleFeatureChange(groupIndex, feature.id, e.target.value)} className="appearance-none py-1.5 px-3 border mt-2 block w-full rounded-lg border-[#d9d9d9]">
                                                     <option value="">{feature.title}</option>
                                                     {feature.options.map(option => (
                                                         <option key={option.id} value={option.id}>{option.title}</option>

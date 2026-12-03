@@ -18,7 +18,7 @@ export function PersonelCard({ name, avatar, role, selected, id, page , setSelec
                     value={statuses?.includes(id) ? 1 : 0}
                     onClick={(e) => e.stopPropagation()}
                     onChange={(e) => setStatuses(prev => (Number(e.target.value) === 1 ? [...(prev || []), id] : (prev || []).filter(item => item !== id)))}
-                    className="border border-[#d9d9d9] rounded-lg bg-white py-1.5 px-3  text-[#212529]"
+                    className="appearance-none border border-[#d9d9d9] rounded-lg bg-white py-1.5 px-3  text-[#212529]"
                 >
                     <option value={1}>
                         {translation?.data?.business?.everyone_can_see}

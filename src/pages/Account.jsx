@@ -243,7 +243,7 @@ export function Account() {
                                         <label className="font-medium text-[#212529]" htmlFor="phone">{translation?.data?.business?.phone}</label>
                                         <div className="flex items-center gap-3.75">
                                             <div>
-                                                <select onChange={(e) => setCode(e.target.value)} value={code} className="border font-medium border-[#D9D9D9] rounded-lg text-base py-1.5 px-3" name="phone" id="phone">
+                                                <select onChange={(e) => setCode(e.target.value)} value={code} className="appearance-none border font-medium border-[#D9D9D9] rounded-lg text-base py-1.5 px-3" name="phone" id="phone">
                                                     <option value="357">(357)</option>
                                                     <option value="90">(90)</option>
                                                     <option value="971">(971)</option>

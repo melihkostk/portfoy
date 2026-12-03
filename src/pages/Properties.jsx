@@ -274,7 +274,7 @@ export function Properties() {
                     </button>
                 </div>
                 <div>
-                    <select value={selectedSorting} onChange={(e) => { setSelectingOption(e.target.value); setPage(1) }} className="border border-[#D9D9D9] h-9.5 w-full rounded-lg py-1.5 px-3 text-[#212529]" name="" id="">
+                    <select value={selectedSorting} onChange={(e) => { setSelectingOption(e.target.value); setPage(1) }} className="appearance-none border border-[#D9D9D9] h-9.5 w-full rounded-lg py-1.5 px-3 text-[#212529]" name="" id="">
                         {sortingOptions.map(item => (
                             <option value={item.key} key={item.key}>{item.title}</option>
                         ))}
@@ -421,7 +421,7 @@ export function Properties() {
 
                                                             {param.input_type === "select" && (
                                                                 <select
-                                                                    className="border border-[#ced4da] rounded-lg py-1.5 px-3 min-h-9.5"
+                                                                    className="appearance-none border border-[#ced4da] rounded-lg py-1.5 px-3 min-h-9.5"
                                                                     value={paramValues[param.id] ?? ""}
                                                                     onChange={(e) => handleSelectParam(param.id, e.target.value)}
                                                                 >

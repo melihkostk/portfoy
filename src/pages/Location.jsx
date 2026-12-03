@@ -240,7 +240,7 @@ export function Location() {
                     <form onSubmit={handleAddLocation} className="w-full">
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="country">{translation?.data?.business?.choose?.country}</label>
-                            <select onChange={(e) => setCountryId(e.target.value)} className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="country" id="country">
+                            <select onChange={(e) => setCountryId(e.target.value)} className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="country" id="country">
                                 <option value="">{translation?.data?.business?.choose?.country}</option>
                                 {countries.data.map(item => (
                                     <option value={item.id} key={item.title}>{item.title}</option>
@@ -249,7 +249,7 @@ export function Location() {
                         </div>
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="city">{translation?.data?.business?.choose?.city}</label>
-                            <select onChange={(e) => setCityId(e.target.value)} className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="city" id="city">
+                            <select onChange={(e) => setCityId(e.target.value)} className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="city" id="city">
                                 <option value="">{translation?.data?.business?.choose?.city}</option>
                                 {cities?.map(item => (
                                     <option value={item.id} key={item.title}>{item.title}</option>
@@ -258,7 +258,7 @@ export function Location() {
                         </div>
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="district">{translation?.data?.business?.choose?.district}</label>
-                            <select onChange={(e) => setDistrictId(e.target.value)} className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="district" id="district">
+                            <select onChange={(e) => setDistrictId(e.target.value)} className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="district" id="district">
                                 <option value="">{translation?.data?.business?.choose?.district}</option>
                                 {district?.map(item => (
                                     <option value={item.id} key={item.title}>{item.title}</option>
@@ -267,7 +267,7 @@ export function Location() {
                         </div>
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="street">{translation?.data?.business?.choose?.street}</label>
-                            <select onChange={(e) => setStreetId(e.target.value)} className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="street" id="street">
+                            <select onChange={(e) => setStreetId(e.target.value)} className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="street" id="street">
                                 <option value="">{translation?.data?.business?.choose?.street}</option>
                                 {street?.map(item => (
                                     <option value={item.id} key={item.title}>{item.title}</option>
@@ -293,7 +293,7 @@ export function Location() {
                     <form onSubmit={handleEditLocation} className="w-full">
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="editCountry">{translation?.data?.business?.choose?.country}</label>
-                            <select required value={editCountryId} onChange={(e) => setEditCountryId(e.target.value)} className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="country" id="editCountry">
+                            <select required value={editCountryId} onChange={(e) => setEditCountryId(e.target.value)} className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="country" id="editCountry">
                                 {countries.data.map(item => (
                                     <option value={item.id} key={item.title}>{item.title}</option>
                                 ))}
@@ -301,7 +301,7 @@ export function Location() {
                         </div>
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" required htmlFor="editCity">{translation?.data?.business?.choose?.city}</label>
-                            <select value={editCityId} onChange={(e) => setEditCityId(e.target.value)} className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="city" id="editCity">
+                            <select value={editCityId} onChange={(e) => setEditCityId(e.target.value)} className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="city" id="editCity">
                                 {editCities?.map(item => (
                                     <option value={item.id} key={item.title}>{item.title}</option>
                                 ))}
@@ -309,7 +309,7 @@ export function Location() {
                         </div>
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="editDistrict">{translation?.data?.business?.choose?.district}</label>
-                            <select required value={editDistrictId} onChange={(e) => setEditDistrictId(e.target.value)} className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="district" id="editDistrict">
+                            <select required value={editDistrictId} onChange={(e) => setEditDistrictId(e.target.value)} className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="district" id="editDistrict">
                                 {editDistrict?.map(item => (
                                     <option value={item.id} key={item.title}>{item.title}</option>
                                 ))}
@@ -317,7 +317,7 @@ export function Location() {
                         </div>
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="editStreet">{translation?.data?.business?.choose?.street}</label>
-                            <select required value={editStreetId} onChange={(e) => setEditStreetId(e.target.value)} className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="street" id="editStreet">
+                            <select required value={editStreetId} onChange={(e) => setEditStreetId(e.target.value)} className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="street" id="editStreet">
                                 {editStreet?.map(item => (
                                     <option value={item.id} key={item.title}>{item.title}</option>
                                 ))}

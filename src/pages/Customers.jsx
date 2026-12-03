@@ -127,7 +127,7 @@ export function Customers() {
                     <form action="" onSubmit={handleCustomerSubmit}>
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="language">{translation?.data?.business?.language}</label>
-                            <select className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="language" id="language">
+                            <select className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" name="language" id="language">
                                 {languages.map(item => (
                                     <option key={item.name}>{item.name}</option>
                                 ))}
@@ -144,7 +144,7 @@ export function Customers() {
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="phone">{translation?.data?.business?.phone}</label>
                             <div className="flex gap-3.75">
-                                <select className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" value={code} onChange={(e) => setCode(e.target.value)} name="" id="">
+                                <select className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9]" value={code} onChange={(e) => setCode(e.target.value)} name="" id="">
                                     <option value="90">(90)</option>
                                     <option value="357">(357)</option>
                                     <option value="971">(971)</option>

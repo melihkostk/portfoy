@@ -256,7 +256,7 @@ export function Team() {
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="phone">{translation?.data?.business?.phone}</label>
                             <div className="flex gap-3.75">
-                                <select className="border py-1.5 px-3 rounded-lg border-[#d9d9d9]" value={code} onChange={(e) => setCode(e.target.value)} name="" id="">
+                                <select className="appearance-none border py-1.5 px-3 rounded-lg border-[#d9d9d9]" value={code} onChange={(e) => setCode(e.target.value)} name="" id="">
                                     <option value="90">(90)</option>
                                     <option value="357">(357)</option>
                                     <option value="971">(971)</option>
@@ -269,7 +269,7 @@ export function Team() {
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="role">{translation?.data?.business?.role}</label>
                             <div className="flex gap-1">
-                                <select value={role} onChange={(e) => setRole(e.target.value)} required className="border w-full py-1.5 px-3 rounded-lg border-[#d9d9d9] cursor-pointer" name="role" id="role">
+                                <select value={role} onChange={(e) => setRole(e.target.value)} required className="appearance-none border w-full py-1.5 px-3 rounded-lg border-[#d9d9d9] cursor-pointer" name="role" id="role">
                                     {roles.map(item => (
                                         <option value={item.key} key={item.key}>{item.title}</option>
                                     ))}
@@ -306,7 +306,7 @@ export function Team() {
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="editPhone">{translation?.data?.business?.phone}</label>
                             <div className="flex gap-3.75">
-                                <select className="border py-1.5 px-3 rounded-lg text-[#212529] font-medium border-[#d9d9d9]" value={editCode} onChange={(e) => setEditCode(e.target.value)} name="" id="">
+                                <select className="appearance-none border py-1.5 px-3 rounded-lg text-[#212529] font-medium border-[#d9d9d9]" value={editCode} onChange={(e) => setEditCode(e.target.value)} name="" id="">
                                     <option value="90">(90)</option>
                                     <option value="357">(357)</option>
                                     <option value="971">(971)</option>
@@ -318,7 +318,7 @@ export function Team() {
                         </div>
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="editRole">{translation?.data?.business?.role}</label>
-                            <select value={editRole} onChange={(e) => setEditRole(e.target.value)} required className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9] cursor-pointer" name="role" id="editRole">
+                            <select value={editRole} onChange={(e) => setEditRole(e.target.value)} required className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9] cursor-pointer" name="role" id="editRole">
                                 {roles.map(item => (
                                     <option value={item.key} key={item.key}>{item.title}</option>
                                 ))}
@@ -349,7 +349,7 @@ export function Team() {
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="inviteEditPhone">{translation?.data?.business?.phone}</label>
                             <div className="flex gap-3.75">
-                                <select className="border py-1.5 px-3 rounded-lg border-[#d9d9d9]" value={inviteEditCode} onChange={(e) => setInviteEditCode(e.target.value)} name="" id="">
+                                <select className="appearance-none border py-1.5 px-3 rounded-lg border-[#d9d9d9]" value={inviteEditCode} onChange={(e) => setInviteEditCode(e.target.value)} name="" id="">
                                     <option value="90">(90)</option>
                                     <option value="357">(357)</option>
                                     <option value="971">(971)</option>
@@ -361,7 +361,7 @@ export function Team() {
                         </div>
                         <div className="flex flex-col w-full mb-2">
                             <label className="text-[#212529] font-medium" htmlFor="inviteEditRole">{translation?.data?.business?.role}</label>
-                            <select value={inviteEditRole} onChange={(e) => setInviteEditRole(e.target.value)} required className="border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9] cursor-pointer" name="role" id="inviteEditRole">
+                            <select value={inviteEditRole} onChange={(e) => setInviteEditRole(e.target.value)} required className="appearance-none border text-[#212529] font-medium py-1.5 px-3 rounded-lg border-[#d9d9d9] cursor-pointer" name="role" id="inviteEditRole">
                                 {roles.map(item => (
                                     <option value={item.key} key={item.key}>{item.title}</option>
                                 ))}

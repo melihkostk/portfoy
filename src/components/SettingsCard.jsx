@@ -6,11 +6,11 @@ export function SettingsCard({ title, description, setPersonalSelectPopUp, prefe
         <div className="flex justify-between items-center max-[992px]:flex-col max-[992px]:items-start max-[992px]:gap-7.5 p-7.5 my-3.75 rounded-lg bg-[#f8f8f8]">
             <div>
                 <p className="text-xl text-[#212529] font-semibold">{title}</p>
-                <p className="text-sm text-[#212529] opacity-70">{description}</p>
+                <p className="text-sm text-[#212529] opacity-70 font-medium">{description}</p>
             </div>
             <div>
                 {title !== translation.data?.business?.company_settings?.price_offers?.title ? <div className="flex items-center gap-2">
-                    <select value={infoStatus ?? undefined} onChange={(e) => onChange(Number(e.target.value))} className="border border-[#d9d9d9] rounded-lg bg-white py-1.5 px-3" name="" id="">
+                    <select value={infoStatus ?? undefined} onChange={(e) => onChange(Number(e.target.value))} className="appearance-none border border-[#d9d9d9] rounded-lg bg-white py-1.5 px-3" name="" id="">
                     <option value={1}>
                         {translation?.data?.business?.everyone_can_see}
                     </option>

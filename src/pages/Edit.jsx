@@ -129,7 +129,7 @@ export function Edit() {
                                 <label className="text-[#212529] font-medium" htmlFor="tax-plate">{translation?.data?.business?.tax_plate}</label>
                                 <input id="tax-plate" name="tax-plate" onChange={(e) => setTaxPlate(e.target.files[0])} className="px-3 font-medium py-1.5 border border-[#D9D9D9] rounded-lg bg-white" type="file" placeholder={translation?.data?.business?.tax_plate} />
                                 <a href="" className="text-[#7f7f7f] text-sm font-medium mt-1.25 hover:text-[#27C5D2] transition-colors duration-300 ease-in-out flex items-end gap-1">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye preview-icon"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-eye preview-icon"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
                                     {translation?.data?.business?.view_file}
                                 </a>
                             </div>
@@ -141,7 +141,7 @@ export function Edit() {
                                 <label className="text-[#212529] font-medium" htmlFor="licenceFile">{translation?.data?.business?.licence_file}</label>
                                 <input id="licenceFile" name="licenceFile" onChange={(e) => setLicenceFile(e.target.files[0])} className="px-3 font-medium py-1.5 border border-[#D9D9D9] bg-white rounded-lg" type="file" placeholder={translation?.data?.business?.licence_file} />
                                 <a href="" className="text-[#7f7f7f] text-sm font-medium mt-1.25 hover:text-[#27C5D2] transition-colors duration-300 ease-in-out flex items-end gap-1">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye preview-icon"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-eye preview-icon"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
                                     {translation?.data?.business?.view_file}
                                 </a>
                             </div>
@@ -161,7 +161,7 @@ export function Edit() {
                             <div className="flex flex-col w-[48%] max-[992px]:w-full m-2.5 max-[992px]:m-0">
                                 <label className="text-[#212529] font-medium" htmlFor="phone">{translation?.data?.business?.phone}</label>
                                 <div className="flex gap-3.75">
-                                    <select id="phone" name="phone" value={code} onChange={(e) => setCode(e.target.value)} className="py-1.5 font-medium bg-white pl-3 pr-9 border border-[#d9d9d9] rounded-lg">
+                                    <select id="phone" name="phone" value={code} onChange={(e) => setCode(e.target.value)} className="appearance-none py-1.5 font-medium bg-white pl-3 pr-9 border border-[#d9d9d9] rounded-lg">
                                         <option value="357">(357)</option>
                                         <option value="90">(90)</option>
                                         <option value="971">(971)</option>

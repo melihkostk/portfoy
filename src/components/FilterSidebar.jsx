@@ -57,7 +57,7 @@ export function FilterSidebar({ type, companyProperties, team, currencie, select
                 </div>
                 <div className="mb-5">
                     <label className="text-sm font-medium text-[#878787] mb-2" htmlFor="personal">{translation?.data?.business?.choose?.personal}</label>
-                    <select id="personal" name="personal" value={selectedTeam} onChange={(e) => setSelectedTeam(e.target.value)} className="block w-full font-medium mt-2 border border-[#d9d9d9] rounded-lg py-1.5 pl-3 pr-9">
+                    <select id="personal" name="personal" value={selectedTeam} onChange={(e) => setSelectedTeam(e.target.value)} className="block appearance-none w-full font-medium mt-2 border border-[#d9d9d9] rounded-lg py-1.5 pl-3 pr-9">
                         <option value={""}>{translation?.data?.business?.all}</option>
                         {team?.personals?.map(item => (
                             <option value={item.id} key={item.id}>{item.name}</option>
@@ -71,7 +71,7 @@ export function FilterSidebar({ type, companyProperties, team, currencie, select
                         <input value={maxSell} onChange={(e) => setMaxSell(e.target.value)} type="number" placeholder={translation?.data?.business?.max} className="border font-medium focus:outline-none border-[#d9d9d9] rounded-lg py-1.5 px-3 w-full" />
                     </div>
                     <div className="mt-2">
-                        <select id="price" name="price" value={selectedCurrencie} onChange={(e) => setSelectedCurrencie(e.target.value)} className="border font-medium border-[#d9d9d9] rounded-lg py-1.5 px-3 w-full">
+                        <select id="price" name="price" value={selectedCurrencie} onChange={(e) => setSelectedCurrencie(e.target.value)} className="border appearance-none font-medium border-[#d9d9d9] rounded-lg py-1.5 px-3 w-full">
                             {currencie.map(item => (
                                 <option value={item.id} key={item.id}>({item.code}) {item.title}</option>
                             ))}
@@ -83,7 +83,7 @@ export function FilterSidebar({ type, companyProperties, team, currencie, select
                     <div>
                         <div className="mb-2">
                             <label className="text-[13px] text-[#212529] font-semibold" htmlFor="country">{translation?.data?.business?.choose?.country}</label>
-                            <select name="country" id="country" value={selectedCountry} onChange={(e) => setSelectedCountry(e.target.value)} className="block border font-medium border-[#d9d9d9] rounded-lg py-1.5 px-3 w-full">
+                            <select name="country" id="country" value={selectedCountry} onChange={(e) => setSelectedCountry(e.target.value)} className="block appearance-none border font-medium border-[#d9d9d9] rounded-lg py-1.5 px-3 w-full">
                                 <option value="">{translation?.data?.business?.choose?.country}</option>
                                 {countries?.data?.map(item => (
                                     <option key={item.id} value={item.id}>{item.title}</option>
@@ -92,7 +92,7 @@ export function FilterSidebar({ type, companyProperties, team, currencie, select
                         </div>
                         <div className="mb-2">
                             <label htmlFor="city" className="text-[13px] text-[#212529] font-semibold">{translation?.data?.business?.choose?.city}</label>
-                            <select id="city" name="city" value={selectedCity} onChange={(e) => setSelectedCity(e.target.value)} className="block border font-medium border-[#d9d9d9] rounded-lg py-1.5 px-3 w-full">
+                            <select id="city" name="city" value={selectedCity} onChange={(e) => setSelectedCity(e.target.value)} className="block appearance-none border font-medium border-[#d9d9d9] rounded-lg py-1.5 px-3 w-full">
                                 <option value="">{translation?.data?.business?.choose?.city}</option>
                                 {cities.map(item => (
                                     <option key={item.id} value={item.id}>{item.title}</option>
@@ -101,7 +101,7 @@ export function FilterSidebar({ type, companyProperties, team, currencie, select
                         </div>
                         <div className="mb-2">
                             <label htmlFor="district" className="text-[13px] text-[#212529] font-semibold">{translation?.data?.business?.choose?.district}</label>
-                            <select id="district" name="district" value={selectedDistrict} onChange={(e) => setSelectedDistrict(e.target.value)} className="block border font-medium border-[#d9d9d9] rounded-lg py-1.5 px-3 w-full">
+                            <select id="district" name="district" value={selectedDistrict} onChange={(e) => setSelectedDistrict(e.target.value)} className="block appearance-none border font-medium border-[#d9d9d9] rounded-lg py-1.5 px-3 w-full">
                                 <option value="">{translation?.data?.business?.choose?.district}</option>
                                 {districts.map(item => (
                                     <option key={item.id} value={item.id}>{item.title}</option>

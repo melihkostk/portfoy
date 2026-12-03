@@ -183,7 +183,7 @@ export function Filter({searchParams , typeId}) {
                                                 <input name="max_sell_price" value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} className="border border-[#d9d9d9] py-1.5 px-3 w-full rounded-lg focus:outline-none" type="text" placeholder={translation?.data?.business?.max} />
                                             </div>
                                             <div>
-                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
+                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="appearance-none py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
                                                     {currencies.map(item => (
                                                         <option key={item.id} value={item.id}>{item.code}</option>
                                                     ))}
@@ -211,7 +211,7 @@ export function Filter({searchParams , typeId}) {
                                         <div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.country}</label>
-                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
+                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.country}
                                                     </option>
@@ -222,7 +222,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.city}</label>
-                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
+                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.city}
                                                     </option>
@@ -233,7 +233,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.district}</label>
-                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
+                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.district}
                                                     </option>
@@ -244,7 +244,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.street}</label>
-                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
+                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.street}
                                                     </option>
@@ -285,7 +285,7 @@ export function Filter({searchParams , typeId}) {
                                                 <input name="max_price" value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} className="border border-[#d9d9d9] py-1.5 px-3 w-full rounded-lg focus:outline-none" type="text" placeholder={translation?.data?.business?.max} />
                                             </div>
                                             <div>
-                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
+                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="appearance-none py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
                                                     {currencies.map(item => (
                                                         <option key={item.id} value={item.id}>{item.code}</option>
                                                     ))}
@@ -313,7 +313,7 @@ export function Filter({searchParams , typeId}) {
                                         <div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.country}</label>
-                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
+                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.country}
                                                     </option>
@@ -324,7 +324,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.city}</label>
-                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
+                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.city}
                                                     </option>
@@ -335,7 +335,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.district}</label>
-                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
+                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.district}
                                                     </option>
@@ -346,7 +346,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.street}</label>
-                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
+                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.street}
                                                     </option>
@@ -363,7 +363,7 @@ export function Filter({searchParams , typeId}) {
                         <div className="flex-1 max-w-full pr-2.5 border-r border-r-[#eeeeee] max-[992px]:border-r-0">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">Oda Sayısı</label>
                             <div className="flex justify-between cursor-pointer w-full">
-                                <select name={findFilterParam("Oda Sayısı")?.id ? `details[${findFilterParam("Oda Sayısı").id}]` : undefined} value={roomCount} onChange={(e) => setRoomCount(e.target.value)} className="font-semibold text-base w-full cursor-pointer">
+                                <select name={findFilterParam("Oda Sayısı")?.id ? `details[${findFilterParam("Oda Sayısı").id}]` : undefined} value={roomCount} onChange={(e) => setRoomCount(e.target.value)} className="appearance-none font-semibold text-base w-full cursor-pointer">
                                     <option value="">{translation?.data?.business?.all}</option>
                                     {findFilterParam("Oda Sayısı")?.options?.map(item => (
                                         <option key={item.id} value={item.id}>{item.title}</option>
@@ -374,7 +374,7 @@ export function Filter({searchParams , typeId}) {
                         <div className="flex-1 max-w-full pr-2.5 border-r border-r-[#eeeeee] max-[992px]:border-r-0">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">Cephe</label>
                             <div className="flex justify-between cursor-pointer w-full">
-                                <select name={findFilterParam("Cephe")?.id ? `details[${findFilterParam("Cephe").id}]` : undefined} value={facadeId} onChange={(e) => setFacadeId(e.target.value)} className="font-semibold text-vase w-full cursor-pointer">
+                                <select name={findFilterParam("Cephe")?.id ? `details[${findFilterParam("Cephe").id}]` : undefined} value={facadeId} onChange={(e) => setFacadeId(e.target.value)} className="appearance-none font-semibold text-vase w-full cursor-pointer">
                                     <option value="">{translation?.data?.business?.all}</option>
                                     {findFilterParam("Cephe")?.options?.map((item) => (
                                         <option key={item.id} value={item.id}>
@@ -387,7 +387,7 @@ export function Filter({searchParams , typeId}) {
                         <div className="flex-1 max-w-full pr-2.5 border-r border-r-[#eeeeee] max-[992px]:border-r-0">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">Isıtma sistemi</label>
                             <div className="flex justify-between cursor-pointer w-full">
-                                <select name={findFilterParam("Isıtma Sistemi")?.id ? `details[${findFilterParam("Isıtma Sistemi").id}]` : undefined} value={heatingId} onChange={(e) => setHeatingId(e.target.value)} className="font-semibold text-base w-full cursor-pointer">
+                                <select name={findFilterParam("Isıtma Sistemi")?.id ? `details[${findFilterParam("Isıtma Sistemi").id}]` : undefined} value={heatingId} onChange={(e) => setHeatingId(e.target.value)} className="appearance-none font-semibold text-base w-full cursor-pointer">
                                     <option value="">{translation?.data?.business?.all}</option>
                                     {findFilterParam("Isıtma Sistemi")?.options?.map((item) => (
                                         <option key={item.id} value={item.id}>
@@ -425,7 +425,7 @@ export function Filter({searchParams , typeId}) {
                                                 <input name="max_price" value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} className="border border-[#d9d9d9] py-1.5 px-3 w-full rounded-lg focus:outline-none" type="text" placeholder={translation?.data?.business?.max} />
                                             </div>
                                             <div>
-                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
+                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="appearance-none py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
                                                     {currencies.map(item => (
                                                         <option key={item.id} value={item.id}>{item.code}</option>
                                                     ))}
@@ -453,7 +453,7 @@ export function Filter({searchParams , typeId}) {
                                         <div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.country}</label>
-                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
+                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.country}
                                                     </option>
@@ -464,7 +464,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.city}</label>
-                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
+                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.city}
                                                     </option>
@@ -475,7 +475,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.district}</label>
-                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
+                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.district}
                                                     </option>
@@ -486,7 +486,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.street}</label>
-                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
+                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.street}
                                                     </option>
@@ -503,7 +503,7 @@ export function Filter({searchParams , typeId}) {
                         <div className="flex-1 max-w-[20%] pr-2.5 border-r border-r-[#eeeeee] max-[992px]:border-r-0">
                             <label className="uppercase text-base text-[#767676] font-semibold" htmlFor="">Oda Sayısı</label>
                             <div className="flex justify-between cursor-pointer w-full">
-                                <select name={findFilterParam("Oda Sayısı")?.id ? `details[${findFilterParam("Oda Sayısı").id}]` : undefined} value={roomCount} onChange={(e) => setRoomCount(e.target.value)} className="font-semibold text-base w-full cursor-pointer">
+                                <select name={findFilterParam("Oda Sayısı")?.id ? `details[${findFilterParam("Oda Sayısı").id}]` : undefined} value={roomCount} onChange={(e) => setRoomCount(e.target.value)} className="appearance-none font-semibold text-base w-full cursor-pointer">
                                     <option value="">{translation?.data?.business?.all}</option>
                                     {findFilterParam("Oda Sayısı")?.options?.map(item => (
                                         <option key={item.id} value={item.id}>{item.title}</option>
@@ -546,7 +546,7 @@ export function Filter({searchParams , typeId}) {
                                                 <input name="max_price" value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} className="border border-[#d9d9d9] py-1.5 px-3 w-full rounded-lg focus:outline-none" type="text" placeholder={translation?.data?.business?.max} />
                                             </div>
                                             <div>
-                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
+                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="appearance-none py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
                                                     {currencies.map(item => (
                                                         <option key={item.id} value={item.id}>{item.code}</option>
                                                     ))}
@@ -574,7 +574,7 @@ export function Filter({searchParams , typeId}) {
                                         <div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.country}</label>
-                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
+                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.country}
                                                     </option>
@@ -585,7 +585,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.city}</label>
-                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
+                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.city}
                                                     </option>
@@ -596,7 +596,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.district}</label>
-                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
+                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.district}
                                                     </option>
@@ -607,7 +607,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.street}</label>
-                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
+                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.street}
                                                     </option>
@@ -624,7 +624,7 @@ export function Filter({searchParams , typeId}) {
                         <div className="flex-1 max-w-full pr-2.5 border-r border-r-[#eeeeee] max-[992px]:border-r-0">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">Oda Sayısı</label>
                             <div className="flex justify-between cursor-pointer w-full">
-                                <select name={findFilterParam("Oda Sayısı")?.id ? `details[${findFilterParam("Oda Sayısı").id}]` : undefined} value={roomCount} onChange={(e) => setRoomCount(e.target.value)} className="font-semibold text-base w-full cursor-pointer">
+                                <select name={findFilterParam("Oda Sayısı")?.id ? `details[${findFilterParam("Oda Sayısı").id}]` : undefined} value={roomCount} onChange={(e) => setRoomCount(e.target.value)} className="appearance-none font-semibold text-base w-full cursor-pointer">
                                     <option value="">Oda Sayısı</option>
                                     {findFilterParam("Oda Sayısı")?.options?.map(item => (
                                         <option key={item.id} value={item.id}>{item.title}</option>
@@ -674,7 +674,7 @@ export function Filter({searchParams , typeId}) {
                                                 <input name="max_price" value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} className="border border-[#d9d9d9] py-1.5 px-3 w-full rounded-lg focus:outline-none" type="text" placeholder={translation?.data?.business?.max} />
                                             </div>
                                             <div>
-                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
+                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="appearance-none py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
                                                     {currencies.map(item => (
                                                         <option key={item.id} value={item.id}>{item.code}</option>
                                                     ))}
@@ -702,7 +702,7 @@ export function Filter({searchParams , typeId}) {
                                         <div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.country}</label>
-                                               <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
+                                               <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.country}
                                                     </option>
@@ -713,7 +713,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.city}</label>
-                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
+                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.city}
                                                     </option>
@@ -724,7 +724,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.district}</label>
-                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
+                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.district}
                                                     </option>
@@ -735,7 +735,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.street}</label>
-                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
+                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.street}
                                                     </option>
@@ -777,7 +777,7 @@ export function Filter({searchParams , typeId}) {
                                                 <input name="max_price" value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} className="border border-[#d9d9d9] py-1.5 px-3 w-full rounded-lg focus:outline-none" type="text" placeholder={translation?.data?.business?.max} />
                                             </div>
                                             <div>
-                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
+                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="appearance-none py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
                                                     {currencies.map(item => (
                                                         <option key={item.id} value={item.id}>{item.code}</option>
                                                     ))}
@@ -805,7 +805,7 @@ export function Filter({searchParams , typeId}) {
                                         <div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.country}</label>
-                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
+                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.country}
                                                     </option>
@@ -816,7 +816,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.city}</label>
-                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
+                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.city}
                                                     </option>
@@ -827,7 +827,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.district}</label>
-                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
+                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.district}
                                                     </option>
@@ -838,7 +838,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.street}</label>
-                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
+                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.street}
                                                     </option>
@@ -855,7 +855,7 @@ export function Filter({searchParams , typeId}) {
                         <div className="flex-1 max-w-full pr-2.5">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">Arsa Tapu Türü</label>
                             <div className="flex justify-between cursor-pointer w-full">
-                                <select name={findFilterParam("Arsa Tapu Türü")?.id ? `details[${findFilterParam("Arsa Tapu Türü").id}]` : undefined} value={landTitleTypeId} onChange={(e) => setLandTitleTypeId(e.target.value)} className="text-base font-semibold w-full" id="">
+                                <select name={findFilterParam("Arsa Tapu Türü")?.id ? `details[${findFilterParam("Arsa Tapu Türü").id}]` : undefined} value={landTitleTypeId} onChange={(e) => setLandTitleTypeId(e.target.value)} className="appearance-none text-base font-semibold w-full" id="">
                                     <option value="">Arsa Tapu Türü</option>
                                     {findFilterParam("Arsa Tapu Türü")?.options?.map(item => (
                                         <option key={item.id} value={item.id}>{item.title}</option>
@@ -898,7 +898,7 @@ export function Filter({searchParams , typeId}) {
                                                 <input name="max_price" value={maxPrice} onChange={(e) => setMaxPrice(e.target.value)} className="border border-[#d9d9d9] py-1.5 px-3 w-full rounded-lg focus:outline-none" type="text" placeholder={translation?.data?.business?.max} />
                                             </div>
                                             <div>
-                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
+                                                <select name="currency_id" value={currencieId} onChange={(e) => setCurrenciId(e.target.value)} className="appearance-none py-2 pl-3 pr-9 w-full border border-[#d9d9d9] rounded-lg" id="">
                                                     {currencies.map(item => (
                                                         <option key={item.id} value={item.id}>{item.code}</option>
                                                     ))}
@@ -926,7 +926,7 @@ export function Filter({searchParams , typeId}) {
                                         <div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.country}</label>
-                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
+                                                <select value={countryId} placeholder="{translation?.data?.business?.choose?.country}" onChange={(e) => setCountryId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="country_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.country}
                                                     </option>
@@ -937,7 +937,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.city}</label>
-                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
+                                                <select value={cityId} onChange={(e) => setCityId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="city_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.city}
                                                     </option>
@@ -948,7 +948,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.district}</label>
-                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
+                                                <select value={districtId} onChange={(e) => setDistrictId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="district_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.district}
                                                     </option>
@@ -959,7 +959,7 @@ export function Filter({searchParams , typeId}) {
                                             </div>
                                             <div className="flex flex-col">
                                                 <label className="text-sm text-[#747474]" htmlFor="">{translation?.data?.business?.choose?.street}</label>
-                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
+                                                <select value={streetId} onChange={(e) => setStreetId(e.target.value)} className="appearance-none py-1.5 pl-3 pr-9 border border-[#d9d9d9] rounded" name="street_id" id="">
                                                     <option value="" disabled>
                                                         {translation?.data?.business?.choose?.street}
                                                     </option>
@@ -982,7 +982,7 @@ export function Filter({searchParams , typeId}) {
                         </div>
                         <div className="flex-1 max-w-full pr-2.5">
                             <label className="uppercase text-[13px] text-[#767676] font-semibold" htmlFor="">Tarla Tapu Türü</label>
-                            <select name={findFilterParam("Tarla Tapu Türü")?.id ? `details[${findFilterParam("Tarla Tapu Türü").id}]` : undefined} value={fieldTitleTypeId} onChange={(e) => setFieldTitleTypeId(e.target.value)} className="text-base font-semibold w-full" id="">
+                            <select name={findFilterParam("Tarla Tapu Türü")?.id ? `details[${findFilterParam("Tarla Tapu Türü").id}]` : undefined} value={fieldTitleTypeId} onChange={(e) => setFieldTitleTypeId(e.target.value)} className="appearance-none text-base font-semibold w-full" id="">
                                 <option value="">Tarla Tapu Türü</option>
                                 {findFilterParam("Tarla Tapu Türü")?.options?.map(item => (
                                     <option key={item.id} value={item.id}>{item.title}</option>

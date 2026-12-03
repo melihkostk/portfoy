@@ -171,25 +171,25 @@ export function Application() {
                                     <h3 className="text-sm mb-3.75 uppercase text-[#C9C9C9] font-bold">{translation?.data?.business?.location_info}</h3>
                                     <div className="flex flex-col gap-3.75">
                                         <div className="flex justify-between border border-[#EDEDED] rounded-lg">
-                                            <select value={selectedCountry} onChange={(e) => setSelectedCountry(e.target.value)} className="py-1.5 max-w-full min-w-0 w-0 flex-1 h-10 pl-3 pr-9 text-[#B4B4B4] font-medium flex items-center whitespace-nowrap overflow-hidden text-ellipsis">
+                                            <select value={selectedCountry} onChange={(e) => setSelectedCountry(e.target.value)} className="appearance-none py-1.5 max-w-full min-w-0 w-0 flex-1 h-10 pl-3 pr-9 text-[#B4B4B4] font-medium flex items-center whitespace-nowrap overflow-hidden text-ellipsis">
                                                 <option value="">{translation?.data?.business?.choose?.country}</option>
                                                 {countries?.data?.map(item => (
                                                     <option value={item.id} key={item.id}>{item.title}</option>
                                                 ))}
                                             </select>
-                                            <select value={selectedCity} onChange={(e) => setSelectedCity(e.target.value)} className="py-1.5 max-w-full min-w-0 w-0 flex-1 h-10 pl-3 pr-9 text-[#B4B4B4] font-medium flex items-center whitespace-nowrap overflow-hidden text-ellipsis">
+                                            <select value={selectedCity} onChange={(e) => setSelectedCity(e.target.value)} className="appearance-none py-1.5 max-w-full min-w-0 w-0 flex-1 h-10 pl-3 pr-9 text-[#B4B4B4] font-medium flex items-center whitespace-nowrap overflow-hidden text-ellipsis">
                                                 <option value="">{translation?.data?.business?.choose?.city}</option>
                                                 {cities?.map(item => (
                                                     <option value={item.id} key={item.id}>{item.title}</option>
                                                 ))}
                                             </select>
-                                            <select value={selectedDistrict} onChange={(e) => setSelectedDistrict(e.target.value)} className="py-1.5 max-w-full min-w-0 w-0 flex-1 h-10 pl-3 pr-9 text-[#B4B4B4] font-medium flex items-center whitespace-nowrap overflow-hidden text-ellipsis">
+                                            <select value={selectedDistrict} onChange={(e) => setSelectedDistrict(e.target.value)} className="appearance-none py-1.5 max-w-full min-w-0 w-0 flex-1 h-10 pl-3 pr-9 text-[#B4B4B4] font-medium flex items-center whitespace-nowrap overflow-hidden text-ellipsis">
                                                 <option value="">{translation?.data?.business?.choose?.district}</option>
                                                 {districts?.map(item => (
                                                     <option value={item.id} key={item.id}>{item.title}</option>
                                                 ))}
                                             </select>
-                                            <select className="py-1.5 flex-1 max-w-full min-w-0 w-0 h-10 pl-3 pr-9 text-[#B4B4B4] font-medium flex items-center whitespace-nowrap overflow-hidden text-ellipsis">
+                                            <select className="appearance-none py-1.5 flex-1 max-w-full min-w-0 w-0 h-10 pl-3 pr-9 text-[#B4B4B4] font-medium flex items-center whitespace-nowrap overflow-hidden text-ellipsis">
                                                 <option value="">{translation?.data?.business?.choose?.street}</option>
                                                 {streets?.map(item => (
                                                     <option value={item.id} key={item.id}>{item.title}</option>
