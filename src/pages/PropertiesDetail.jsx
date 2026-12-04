@@ -266,8 +266,10 @@ export function PropertiesDetail() {
                                 <p className="text-[#FFCA64] text-[25px] font-semibold mb-4">{details?.prices?.primary?.formatted}</p>
                             </div>}
                             <div>
-                                <p className="uppercase text-[#5f5f5f] text-xs font-semibold">{translation?.data?.business?.sell_price}</p>
-                                <p className="text-[#FFCA64] text-[25px] font-semibold mb-4">{details?.prices?.primary?.formatted}</p>
+                                <p className="uppercase text-[#5f5f5f] text-xs font-semibold">{!details.hasPriceRange ? translation?.data?.business?.sell_price : translation?.data?.business?.price}</p>
+                                <div className="flex">
+                                    <p className="text-[#FFCA64] text-[25px] font-semibold mb-4">{!details.hasPriceRange ? details?.prices?.primary?.formatted : `${details?.prices?.primary?.formatted} - ${details?.prices?.secondary?.formatted}`}</p>
+                                </div>
                             </div>
                             {details?.badges?.[0]?.title && (
                                 <div className={`uppercase text-xs ${details?.badges?.[0]?.key === "discounted" || details?.badges?.[0]?.key === "draft" ? "bg-[#FFCA64]" : "bg-[#27c5d2] text-white"} w-fit py-1.25 px-2 rounded-lg font-semibold`}>{details.badges[0].title}</div>
