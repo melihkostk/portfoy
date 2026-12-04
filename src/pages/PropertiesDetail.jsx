@@ -263,7 +263,7 @@ export function PropertiesDetail() {
                         <div className="mb-4">
                             {details?.show_pass_price && <div>
                                 <p className="uppercase text-[#5f5f5f] text-xs font-semibold">{translation?.data?.business?.pass_price}</p>
-                                <p className="text-[#FFCA64] text-[25px] font-semibold mb-4">{details?.prices?.primary?.formatted}</p>
+                                <p className="text-[#FFCA64] text-[25px] font-semibold mb-4">{details?.prices?.secondary?.formatted}</p>
                             </div>}
                             <div>
                                 <p className="uppercase text-[#5f5f5f] text-xs font-semibold">{!details.hasPriceRange ? translation?.data?.business?.sell_price : translation?.data?.business?.price}</p>
