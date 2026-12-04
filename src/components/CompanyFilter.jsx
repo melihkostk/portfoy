@@ -78,7 +78,10 @@ export function CompanyFilter({ type, setSelectedType, setSelectedPropertyType, 
             </div>
             {page !== "wishlist" && <div className="grow max-[992px]:w-full">
                 <label className="font-medium" htmlFor="q">{translation?.data?.business?.search_in_companies}</label>
-                <input value={q} onChange={(e) => setQ(e.target.value)} className="bg-white appearance-none font-medium focus:outline-none py-2 px-3 border w-full border-[#D9D9D9] rounded-lg" type="text" placeholder={translation?.data?.business?.search_in_companies} name="q" id="q" />
+                <div className="flex relative">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#949494" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" className="lucide absolute top-3 left-2 lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+                    <input value={q} onChange={(e) => setQ(e.target.value)} className="bg-white appearance-none font-medium focus:outline-none py-2 px-3 pl-8 border w-full border-[#D9D9D9] rounded-lg" type="text" placeholder={translation?.data?.business?.search_in_companies} name="q" id="q" />
+                </div>
             </div>}
             <div className="grow max-[992px]:w-full">
                 <button onClick={() => filterCompany(page === "wishlist" ? selectedPropertyType : selectedType, selectedCountry, selectedCity, selectedDistrict, q)} className="w-full bg-[#27C5D2] max-[992px]:w-full text-white text-sm/6 py-2 px-5 border border-transparent font-semibold cursor-pointer whitespace-nowrap rounded-lg hover:bg-[#026872] transition-colors duration-300 ease-in-out">{translation?.data?.business?.filter_apply}</button>

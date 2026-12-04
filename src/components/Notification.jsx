@@ -19,7 +19,7 @@ export function Notification({ content, time, is_read, handleMarkAsRead, id, typ
                     {content}
                 </p>
                 <div className="flex items-center opacity-50 gap-1">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-clock-2 preview-icon"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4-2"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-clock-2 preview-icon"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4-2"/></svg>
                     <p className="text-xs text-black font-medium">
                         {time}
                     </p>
