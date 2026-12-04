@@ -261,7 +261,7 @@ export function PropertiesDetail() {
                             </div>
                         </Link>
                         <div className="mb-4">
-                            {details?.show_pass_price && <div>
+                            {(details?.show_pass_price !== false && !details.hasPriceRange) && <div>
                                 <p className="uppercase text-[#5f5f5f] text-xs font-semibold">{translation?.data?.business?.pass_price}</p>
                                 <p className="text-[#FFCA64] text-[25px] font-semibold mb-4">{details?.prices?.secondary?.formatted}</p>
                             </div>}
@@ -300,8 +300,9 @@ export function PropertiesDetail() {
                                 </button>
                             </div>
                         )}
-                        {details.status !== "draft" && <div className="mt-10">
-                            <a className="text-[#767676] text-sm font-semibold cursor-pointer hover:text-black transition-colors duration-300 ease-in-out" href="#detail">{translation?.data?.business?.show_property_details_description}</a>
+                        {details.status !== "draft" && <div className="mt-10 flex flex-wrap items-center text-[#767676] hover:text-black transition-colors duration-300 ease-in-out">
+                            <a className="text-sm font-semibold cursor-pointer" href="#detail">{translation?.data?.business?.show_property_details_description}</a>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="lucide ml-1.5 lucide-chevron-down preview-icon"><path d="m6 9 6 6 6-6"/></svg>
                         </div>}
                     </div>
                 </div>
