@@ -24,7 +24,7 @@ export function TeamCard({ name, whatsapp ,roleKey , setPermissionName , setPerm
                         <p className="text-sm font-medium">{is_active ? translation?.data?.business?.passive_personal : translation?.data?.business?.reactive_personal}</p>
                     </div>
                 </div>
-                {<div className={`py-1 px-4 text-[#747474] ${role === translation?.data?.business?.roles?.chairmen ? "" : "cursor-pointer hover:text-black transition-colors duration-300 ease-in-out"}`}>
+                {<div className={`py-1 px-4 text-[#747474] ${roleKey === "chairmen" ? "" : "cursor-pointer hover:text-black transition-colors duration-300 ease-in-out"}`}>
                     <button disabled={roleKey === "chairmen"} onClick={() => { onEditClick(); setOptionsShown(false) }} className={`${roleKey === "chairmen" ? "opacity-50" : "cursor-pointer"} text-sm flex`}>
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide mr-2 lucide-pencil preview-icon"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg>
                         <p className="text-sm font-medium">{translation?.data?.business?.edit}</p>
