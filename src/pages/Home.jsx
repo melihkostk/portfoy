@@ -18,27 +18,33 @@ import { getArticles } from "../services/articlesApi"
 
 export function Home() {
 
-  const { locale, translation, translationLoaded } = useAppContext();
+  const { locale, translation, translationLoaded, authChecked } = useAppContext();
 
   const [pricingCate, setPricingCate] = useState(2)
 
   const [packages, setPackages] = useState([]);
 
   useEffect(() => {
-    getPackages().then(setPackages).catch((error) => console.log(error));
-  }, [])
+    if (authChecked) {
+      getPackages().then(setPackages).catch((error) => console.log(error));
+    }
+  }, [authChecked])
 
   const [types, setTypes] = useState([]);
 
   useEffect(() => {
-    getCompanyTypes(locale).then(setTypes).catch((error) => console.log(error));
-  }, [locale])
+    if (authChecked) {
+      getCompanyTypes(locale).then(setTypes).catch((error) => console.log(error));
+    }
+  }, [locale, authChecked])
 
   const [news, setNews] = useState([])
 
   useEffect(() => {
-    getArticles(locale).then(setNews).catch((error) => console.log(error))
-  }, [locale])
+    if (authChecked) {
+      getArticles(locale).then(setNews).catch((error) => console.log(error))
+    }
+  }, [locale , authChecked])
 
   return (
     <div className='flex flex-col items-center font-sf'>
