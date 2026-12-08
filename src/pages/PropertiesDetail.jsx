@@ -145,6 +145,8 @@ export function PropertiesDetail() {
                     <p className="text-sm text-[#636363] font-medium">{">"}</p>
                     <Link to={"/properties"} className="text-sm text-[#636363] font-medium hover:text-black transition-colors duration-300 ease-in-out">{translation?.data?.business?.properties}</Link>
                     <p className="text-sm text-[#636363] font-medium">{">"}</p>
+                    <Link to={`/properties?type_id=${details?.type?.id}`} className="text-sm text-[#636363] font-medium hover:text-black transition-colors duration-300 ease-in-out">{details?.type?.title}</Link>
+                    <p className="text-sm text-[#636363] font-medium">{">"}</p>
                     <Link className="text-[#9a9898] text-sm font-semibold">{details?.title}</Link>
                 </div>
             </div>
