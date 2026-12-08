@@ -369,10 +369,10 @@ export function Properties() {
                 </div>
             </div>
             <div className={`w-full max-w-[90%] ${filterShown ? "mb-12.5" : "py-5"} ${searchParams.toString() ? "border-b border-b-[#eee] py-7.5" : "py-20"}`}>
-                {filterShown && <div>
+                <div className={`${filterShown ? "block" : "hidden" }`}>
                     <h1 className="text-[35px] font-semibold">{translation?.data?.business?.filter_properties}</h1>
                     <Filter setFilterShown={setFilterShown} searchParams={searchParams} typeId={typeId} />
-                </div>}
+                </div>
                 {searchParams.toString() && <div className="items-end justify-end p-3.75 flex gap-1">
                     <button onClick={() => setAddQuickFilterMenu(true)} className="px-7.5 py-2.5 text-sm cursor-pointer flex items-start hover:bg-[#c3c3c3] transition-colors duration-300 ease-in-out bg-[#f8f8f8] rounded-lg text-[#565656] font-semibold">
                         <img className="w-4 h-4 mr-2.5" src={save} alt="" />
