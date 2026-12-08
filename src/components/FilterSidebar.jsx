@@ -14,9 +14,7 @@ export function FilterSidebar({ type, companyProperties, team, currencie, select
     return (
         <div className="w-full">
             <div className="mb-5 w-full">
-                <div className="bg-[#f8f8f8] text-[#7d7d7d] font-semibold min-w-full text-center py-2.5 rounded-lg hover:bg-[#27C5D2] hover:text-white transition-colors duration-300 ease-in-out">
-                    <Link to={"/properties/create"}>{translation?.data?.business?.create_property}</Link>
-                </div>
+                <Link className="bg-[#f8f8f8] block text-[#7d7d7d] font-semibold min-w-full text-center py-2.5 rounded-lg hover:bg-[#27C5D2] hover:text-white transition-colors duration-300 ease-in-out" to={"/properties/create"}>{translation?.data?.business?.create_property}</Link>
             </div>
             <form action="">
                 <div className="flex justify-between items-center mb-3.75">
@@ -26,7 +24,6 @@ export function FilterSidebar({ type, companyProperties, team, currencie, select
                 <div>
                     <ul className="my-7.5">
                         {type?.map(item => (
-
                             item.id !== 29 ? <li key={item.id} className="flex justify-between items-center mb-1.25">
                                 <div className="flex items-center gap-2 select-none">
                                     <input className="hidden" id={`type-${item.id}`} name="type" type="checkbox" checked={selectedType.includes(item.id)} onChange={() => toggleType(item.id)} />
@@ -152,9 +149,7 @@ export function FilterSidebar({ type, companyProperties, team, currencie, select
                     </div>
                 </div>
                 <button type="button" onClick={() => handleFilter(selectedCountry, selectedCity, selectedDistrict, selectedTeam, minSell, maxSell, selectedCurrencie, status, selectedType)} className="uppercase w-full rounded-lg bg-[#f1f1f1] text-[#4b4b4b] font-semibold text-sm py-2 px-5 sticky bottom-7.5 cursor-pointer hover:bg-[#c3c3c3] transition-colors duration-300 ease-in-out">{translation?.data?.business?.filter_apply}</button>
-
             </form>
-
         </div>
     )
 }
