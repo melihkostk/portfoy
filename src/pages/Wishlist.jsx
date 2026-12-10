@@ -191,6 +191,7 @@ export function Wishlist() {
                                         type={item.type.title}
                                         city={item.city.title}
                                         district={item.district.title}
+                                        propertyType={item?.property_type}
                                         handleToggleWishlist={handleToggleWishlist}
                                     />
                                 )) : (
